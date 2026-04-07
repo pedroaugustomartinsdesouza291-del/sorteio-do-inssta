@@ -1,0 +1,197 @@
+<!DOCTYPE html> 
+ <html lang="pt-br"> 
+ <head> 
+ <meta charset="UTF-8"> 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ <title>Sorteio Oficial</title> 
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet"> 
+  
+ <style> 
+ body { 
+     margin: 0; 
+     font-family: 'Poppins', sans-serif; 
+     background: #0a0a0a; /* Dark Chamativo */
+     background-image: radial-gradient(circle at 50% -20%, #2c2c2c, #0a0a0a);
+     min-height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ } 
+  
+ .container { 
+     max-width: 400px; 
+     width: 100%;
+     margin: 20px; 
+     background: #151515; /* Card Dark */
+     border-radius: 12px; 
+     overflow: hidden; 
+     box-shadow: 0 15px 35px rgba(0,0,0,0.8); 
+     border: 1px solid #252525;
+     color: white;
+ } 
+  
+ .banner { 
+     width: 100%; 
+     height: 180px; 
+     background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da') center/cover no-repeat; 
+     border-bottom: 2px solid #4facfe;
+ } 
+  
+ .content { 
+     padding: 25px; 
+     text-align: center; 
+ } 
+  
+ .logo { 
+     font-size: 13px; 
+     color: #888; 
+     text-transform: uppercase;
+     letter-spacing: 1px;
+ } 
+  
+ h1 { 
+     margin: 12px 0; 
+     font-size: 26px; 
+     font-weight: 900;
+     color: #fff;
+ } 
+  
+ .premio { 
+     color: #4facfe; /* Azul neon mais chamativo para o dark */
+     font-weight: bold; 
+     font-size: 1.2em;
+     margin-bottom: 20px; 
+     text-shadow: 0 0 10px rgba(79, 172, 254, 0.3);
+ } 
+  
+ .section { 
+     text-align: left; 
+     margin-bottom: 20px; 
+     background: rgba(255,255,255,0.03);
+     padding: 15px;
+     border-radius: 10px;
+ } 
+  
+ .section h3 { 
+     margin-bottom: 10px; 
+     font-size: 1em;
+     color: #888;
+ } 
+  
+ .section p { 
+     margin: 6px 0; 
+     font-size: 14px; 
+     color: #ddd;
+ } 
+  
+ input { 
+     width: 100%; 
+     padding: 14px; 
+     margin-top: 12px; 
+     border-radius: 8px; 
+     border: 1px solid #333; 
+     background: #1a1a1a;
+     color: white;
+     box-sizing: border-box;
+     outline: none;
+     transition: border-color 0.3s;
+     font-family: 'Poppins', sans-serif;
+ } 
+
+ input:focus {
+     border-color: #4facfe;
+ }
+  
+ button { 
+     width: 100%; 
+     margin-top: 20px; 
+     padding: 15px; 
+     border: none; 
+     border-radius: 8px; 
+     background: linear-gradient(45deg, #4facfe, #00f2fe); 
+     color: black; 
+     font-weight: 900; 
+     font-size: 16px; 
+     cursor: pointer; 
+     transition: all 0.3s;
+     text-transform: uppercase;
+     font-family: 'Poppins', sans-serif;
+ } 
+  
+ button:hover { 
+     transform: translateY(-2px);
+     box-shadow: 0 5px 15px rgba(79, 172, 254, 0.4);
+ } 
+  
+ .info { 
+     font-size: 13px; 
+     color: #666; 
+     margin-top: 15px; 
+ } 
+  
+ .footer { 
+     font-size: 11px; 
+     color: #444; 
+     margin-top: 20px; 
+     font-weight: bold;
+ } 
+ </style> 
+ </head> 
+  
+ <body> 
+  
+ <div class="container"> 
+  
+     <div class="banner"></div> 
+  
+     <div class="content"> 
+  
+         <div class="logo">@seuinstagram</div> 
+  
+         <h1>SORTEIO OFICIAL</h1> 
+  
+         <div class="premio"> 
+             💰 PRÊMIO: R$100 NO PIX 
+         </div> 
+  
+         <div class="section"> 
+             <h3>REGRAS:</h3> 
+             <p>• Siga o perfil oficial</p> 
+             <p>• Curta o post oficial</p> 
+             <p>• Marque 2 amigos reais</p> 
+         </div> 
+  
+         <input type="text" id="nome" placeholder="Seu nome completo"> 
+         <input type="text" id="instagram" placeholder="Seu @ no Instagram"> 
+  
+         <button onclick="participar()">Participar Agora 🚀</button> 
+  
+         <div class="info"> 
+             Resultado em até 3 dias 
+         </div> 
+  
+         <div class="footer"> 
+             ESTE SORTEIO NÃO É AFILIADO AO INSTAGRAM 
+         </div> 
+  
+     </div> 
+  
+ </div> 
+  
+ <script> 
+ function participar() { 
+     const nome = document.getElementById('nome').value;
+     const instagram = document.getElementById('instagram').value;
+     
+     if (nome && instagram) {
+         alert("Participação confirmada! Boa sorte 🍀"); 
+         document.getElementById('nome').value = '';
+         document.getElementById('instagram').value = '';
+     } else {
+         alert("Por favor, preencha todos os campos.");
+     }
+ } 
+ </script> 
+  
+ </body> 
+ </html>
